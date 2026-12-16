@@ -2,7 +2,7 @@
 
 물건을 모아 돌아와 장비를 개조하고 다시 떠나는 탐사 게임입니다. AI 코딩 도구로 만들고 고친 1인칭 생존 탐사 예시입니다.
 
-- 바로 하기: https://vibe-game-gallery.yoon2566.workers.dev/game-12
+- 바로 하기: https://yoon2566.github.io/vibe-game-12-dead-zone/
 - 조작: WASD 이동 / ←→·마우스 시야 / Space 발사 / E 유지 상호작용
 - 살펴볼 점: 수색·회수·개조로 이어지는 반복 구조
 
